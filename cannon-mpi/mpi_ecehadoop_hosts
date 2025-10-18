@@ -1,0 +1,6 @@
+# example MPI hostfile (copy/adjust for multi-node runs)
+# hostname slots
+# node01 slots=16
+# node02 slots=16
+# node03 slots=16
+# node04 slots=16

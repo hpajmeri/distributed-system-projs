@@ -1,0 +1,5 @@
+target/
+gen-java/
+*.log
+*.class
+*.jar

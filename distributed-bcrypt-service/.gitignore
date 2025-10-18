@@ -1,0 +1,5 @@
+/bin/
+/gen-java/
+/lib/
+*.class
+*.log
